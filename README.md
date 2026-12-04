@@ -207,6 +207,7 @@ claude-code-seo-starter/
 | [claude-context-guard](https://github.com/AntonioBlago/claude-context-guard) | Warns when the context gets expensive and carries a handoff briefing across `/clear` |
 | [delegate-audit](https://github.com/AntonioBlago/delegate-audit) | Lints Claude Code skills and LLM pipelines against the DELEGATE-52 hygiene rules |
 | [visiblyai-mcp-server](https://github.com/AntonioBlago/visiblyai-mcp-server) | The Visibly AI MCP server behind this starter |
+| [anyCMS](https://github.com/AntonioBlago/anycms/blob/main/docs/AGENT_CONNECTOR_SETUP.md) | Sends the articles you approve in Visibly AI to your own blog automatically; the link opens the setup runbook for your agent |
 | [peec-ai-skills](https://github.com/AntonioBlago/peec-ai-skills) | Skills for brand visibility in ChatGPT, Perplexity and Google AI Overviews |
 
 More on the method: [best Claude Code skills for developers](https://www.antonioblago.com/blog/best-claude-code-skills-developers?utm_source=github&utm_medium=readme&utm_campaign=seo-starter).
