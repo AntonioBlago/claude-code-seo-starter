@@ -216,6 +216,12 @@ More on the method: [best Claude Code skills for developers](https://www.antonio
 
 PRs welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md). Found this useful? A ⭐ helps others find it.
 
+## Work with me
+
+I am a freelance SEO consultant working on visibility in Google and AI search.
+
+[SEO freelancer](https://www.antonioblago.com/freelancer/seo)
+
 ## 📜 License
 
 MIT — see [`LICENSE`](LICENSE). Use it commercially, fork it, ship it for your own clients.
